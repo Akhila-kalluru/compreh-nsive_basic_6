@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="2" passed="2" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-04-07T20:55:42 IST" name="Default suite" finished-at="2026-04-07T20:55:46 IST" duration-ms="3768">
+    <groups>
+    </groups>
+    <test started-at="2026-04-07T20:55:42 IST" name="Default test" finished-at="2026-04-07T20:55:46 IST" duration-ms="3768">
+      <class name="Comprehensiveassignment.Comprehensiveassignment.Restassured">
+        <test-method signature="negativeTest_invalidCapital()[pri:0, instance:Comprehensiveassignment.Comprehensiveassignment.Restassured@7fa98a66]" started-at="2026-04-07T20:55:42 IST" name="negativeTest_invalidCapital" finished-at="2026-04-07T20:55:45 IST" duration-ms="2938" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- negativeTest_invalidCapital -->
+        <test-method signature="positiveTest_validCapital()[pri:0, instance:Comprehensiveassignment.Comprehensiveassignment.Restassured@7fa98a66]" started-at="2026-04-07T20:55:45 IST" name="positiveTest_validCapital" finished-at="2026-04-07T20:55:46 IST" duration-ms="796" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- positiveTest_validCapital -->
+      </class> <!-- Comprehensiveassignment.Comprehensiveassignment.Restassured -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
